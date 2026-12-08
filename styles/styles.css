@@ -86,7 +86,7 @@ body.appear {
 
 header {
   height: var(--nav-height);
-  background-color: blue;
+  background-color: red;
 }
 
 header .header,
