@@ -2,8 +2,8 @@
 Your project's description...
 
 ## Environments
-- Preview: https://main--{repo}--{owner}.aem.page/
-- Live: https://main--{repo}--{owner}.aem.live/
+- Preview: https://main--new-eds-test--noormd123.aem.page/
+- Live: https://main--new-eds-test--noormd123.aem.live/
 
 ## Documentation
 
